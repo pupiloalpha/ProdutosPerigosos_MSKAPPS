@@ -8,24 +8,63 @@ import androidx.room.Query
 @Dao
 interface ProdutoDAO {
 
-    // 💡 Função de População Única: Para inserir todos os 2894 registros.
+    @Query("SELECT * FROM riscos ORDER BY codigo ASC")
+    suspend fun buscarTodosRiscos(): List<Risco>
+
     @Insert(onConflict = OnConflictStrategy.REPLACE)
-    suspend fun inserirTodos(produtos: List<Dados>)
+    suspend fun inserirGuias(guias: List<Guia>)
 
-    // 🔎 Função de Busca Otimizada: Para a tela DetalheProduto.kt
-    @Query("SELECT * FROM produtos_perigosos WHERE numeroONU = :onu LIMIT 1")
-    suspend fun buscarPorONU(onu: String?): Dados?
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun inserirRiscos(riscos: List<Risco>)
 
-    // 📜 Função de Consulta (Para a lista inicial de busca, por exemplo)
-    @Query("SELECT * FROM produtos_perigosos ORDER BY numeroONU ASC")
-    suspend fun buscarTodos(): List<Dados>
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun inserirClasses(classes: List<Classe>)
 
-    // Busca um produto pela sua posição na lista.
-    @Query("SELECT * FROM produtos_perigosos ORDER BY numeroONU ASC LIMIT 1 OFFSET :posicao")
-    suspend fun buscarPorPosicao(posicao: Int): Dados?
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun inserirSubclasses(subclasses: List<Subclasse>)
 
-    // Consulta para a pesquisa na tela. Busca por ONU ou Descrição
-    @Query("SELECT * FROM produtos_perigosos WHERE numeroONU LIKE :query OR descricao LIKE :query ORDER BY numeroONU ASC")
-    suspend fun pesquisarProdutos(query: String): List<Dados>
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun inserirProdutos(produtos: List<Produto>)
 
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun inserirDistancias(distancias: List<Distancia>)
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun inserirReageAgua(reageAgua: List<ReageAgua>)
+
+    @Query("SELECT * FROM produtos ORDER BY numeroONU ASC")
+    suspend fun buscarTodos(): List<Produto>
+
+    @Query("SELECT * FROM produtos WHERE numeroONU LIKE :query OR descricao LIKE :query ORDER BY numeroONU ASC")
+    suspend fun pesquisarProdutos(query: String): List<Produto>
+
+    @Query("SELECT * FROM classes WHERE id = :classeId")
+    suspend fun buscarClassePorId(classeId: Int): Classe?
+
+    @Query("SELECT * FROM subclasses WHERE classe_id = :classeId")
+    suspend fun buscarSubclassesPorClasseId(classeId: Int): List<Subclasse>
+
+    @Query("SELECT * FROM produtos WHERE numeroONU = :onu")
+    suspend fun buscarProdutoPorOnu(onu: String): List<Produto>
+
+    @Query("SELECT * FROM guias WHERE numeroGuia = :id")
+    suspend fun buscarGuiaPorId(id: Int): Guia?
+
+    @Query("SELECT * FROM distancias WHERE onu = :onu")
+    suspend fun buscarDistanciaPorOnu(onu: String): Distancia?
+
+    @Query("SELECT * FROM reage_agua WHERE onu = :onu")
+    suspend fun buscarReageAguaPorOnu(onu: String): ReageAgua?
+
+    @Query("SELECT * FROM riscos WHERE codigo = :codigo")
+    suspend fun buscarRiscoPorCodigo(codigo: String): Risco?
+
+    @Query("SELECT * FROM classes WHERE codigo = :codigo")
+    suspend fun buscarClassePorCodigo(codigo: String): Classe?
+
+    @Query("SELECT * FROM subclasses WHERE codigo = :codigo")
+    suspend fun buscarSubclassePorCodigo(codigo: String): Subclasse?
+
+    @Query("SELECT * FROM produtos WHERE id = :id")
+    suspend fun buscarProdutoPorId(id: Int): Produto?
 }

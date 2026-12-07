@@ -1,13 +1,23 @@
 package com.msk.produtosperigosos.db
 
-// AppDatabase.kt
-
 import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
 
-@Database(entities = [Dados::class], version = 1, exportSchema = false)
+@Database(
+    entities = [
+        Produto::class,
+        Guia::class,
+        Risco::class,
+        Classe::class,
+        Subclasse::class,
+        Distancia::class,
+        ReageAgua::class
+    ],
+    version = 11,
+    exportSchema = false
+)
 abstract class ProdutoDB : RoomDatabase() {
     abstract fun produtoDAO(): ProdutoDAO
 
@@ -15,16 +25,29 @@ abstract class ProdutoDB : RoomDatabase() {
         @Volatile
         private var INSTANCE: ProdutoDB? = null
 
+        private const val DATABASE_NAME = "produtos_perigosos_db"
+
         fun getDatabase(context: Context): ProdutoDB {
-            // Garante que só uma instância do DB é criada
             return INSTANCE ?: synchronized(this) {
                 val instance = Room.databaseBuilder(
                     context.applicationContext,
                     ProdutoDB::class.java,
-                    "produtos_perigosos_db"
-                ).build()
+                    DATABASE_NAME
+                )
+                    .fallbackToDestructiveMigration()
+                    .build()
+
                 INSTANCE = instance
                 instance
+            }
+        }
+
+        fun destruirEObterNovoBanco(context: Context): ProdutoDB {
+            synchronized(this) {
+                INSTANCE?.close()
+                INSTANCE = null
+                context.applicationContext.deleteDatabase(DATABASE_NAME)
+                return getDatabase(context)
             }
         }
     }

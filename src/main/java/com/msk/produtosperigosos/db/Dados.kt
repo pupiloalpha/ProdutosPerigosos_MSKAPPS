@@ -1,15 +1,14 @@
 package com.msk.produtosperigosos.db
 
-import androidx.room.Entity
-import androidx.room.PrimaryKey
+import android.os.Parcelable
+import kotlinx.parcelize.Parcelize
 
-@Entity(tableName = "produtos_perigosos")
+@Parcelize
 data class Dados(
-    // A ONU é a chave primária para garantir unicidade e busca rápida.
-    @PrimaryKey
+    val id: Int,
     val numeroONU: String,
     val descricao: String,
     val guiaRisco: String,
     val classeRisco: String,
     val numeroRisco: String
-)
+) : Parcelable

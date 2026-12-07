@@ -1,42 +1,99 @@
 package com.msk.produtosperigosos.db
 
-// DadosSeeder.kt
-
 import android.content.Context
+import android.util.Log
 import com.google.gson.Gson
 import com.google.gson.reflect.TypeToken
 import com.msk.produtosperigosos.R
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import java.lang.reflect.Type
 
 object DadosSeeder {
 
-    // Função de suspensão para rodar de forma assíncrona
-    suspend fun popularBanco(contexto: Context, dao: ProdutoDAO) {
+    private const val TAG = "DadosSeeder"
 
-        // 🚨 CRÍTICO: Rodar o I/O (leitura de arquivo) fora da Main Thread
-        withContext(Dispatchers.IO) {
-            // Verifica se o banco já está populado
-            if (dao.buscarTodos().isNotEmpty()) {
-                return@withContext
-            }
-
+    suspend fun popularBanco(contexto: Context, db: ProdutoDB): Boolean {
+        return withContext(Dispatchers.IO) {
             try {
-                // 1. LER O JSON (que contém o seu array original de 2894 itens)
-                val inputStream = contexto.resources.openRawResource(R.raw.produtos_perigosos)
-                val jsonString = inputStream.bufferedReader().use { it.readText() }
+                val dao = db.produtoDAO()
 
-                // 2. DESERIALIZAR o JSON para a sua List<ProdutoPerigoso>
-                val tipoLista = object : TypeToken<List<Dados>>() {}.type
-                val listaProdutos = Gson().fromJson<List<Dados>>(jsonString, tipoLista)
+                // Se o banco já contiver registros, aborta para não reexecutar
+                if (dao.buscarTodos().isNotEmpty()) {
+                    Log.d(TAG, "Banco de dados já alimentado previamente.")
+                    return@withContext true
+                }
 
-                // 3. INSERIR no Banco de Dados
-                dao.inserirTodos(listaProdutos)
+                Log.d(TAG, "Iniciando leitura dos arquivos JSON e inserção no banco...")
+                val gson = Gson()
 
+                // 1. Guias
+                val guias = carregarJsonList<Guia>(contexto, R.raw.guias, gson, object : TypeToken<List<Guia>>() {}.type)
+                    ?.filterNotNull()
+                if (!guias.isNullOrEmpty()) {
+                    dao.inserirGuias(guias)
+                }
+
+                // 2. Riscos
+                val riscos = carregarJsonList<Risco>(contexto, R.raw.riscos, gson, object : TypeToken<List<Risco>>() {}.type)
+                    ?.filterNotNull()
+                if (!riscos.isNullOrEmpty()) {
+                    dao.inserirRiscos(riscos)
+                }
+
+                // 3. Classes
+                val classes = carregarJsonList<Classe>(contexto, R.raw.classes_risco, gson, object : TypeToken<List<Classe>>() {}.type)
+                    ?.filterNotNull()
+                if (!classes.isNullOrEmpty()) {
+                    dao.inserirClasses(classes)
+                }
+
+                // 4. Subclasses
+                val subclasses = carregarJsonList<Subclasse>(contexto, R.raw.subclasses_risco, gson, object : TypeToken<List<Subclasse>>() {}.type)
+                    ?.filterNotNull()
+                if (!subclasses.isNullOrEmpty()) {
+                    dao.inserirSubclasses(subclasses)
+                }
+
+                // 5. Produtos
+                val produtos = carregarJsonList<Produto>(contexto, R.raw.produtos, gson, object : TypeToken<List<Produto>>() {}.type)
+                    ?.filterNotNull()
+                if (!produtos.isNullOrEmpty()) {
+                    dao.inserirProdutos(produtos)
+                }
+
+                // 6. Distancias
+                val distancias = carregarJsonList<Distancia>(contexto, R.raw.distancias, gson, object : TypeToken<List<Distancia>>() {}.type)
+                    ?.filterNotNull()
+                if (!distancias.isNullOrEmpty()) {
+                    dao.inserirDistancias(distancias)
+                }
+
+                // 7. Reage Água
+                val reageAgua = carregarJsonList<ReageAgua>(contexto, R.raw.reageagua, gson, object : TypeToken<List<ReageAgua>>() {}.type)
+                    ?.filterNotNull()
+                if (!reageAgua.isNullOrEmpty()) {
+                    dao.inserirReageAgua(reageAgua)
+                }
+
+                Log.d(TAG, "Carga inicial do banco de dados concluída com sucesso!")
+                true
             } catch (e: Exception) {
-                // Tratar erro (e.g., Logar que o JSON está inválido ou faltando)
-                e.printStackTrace()
+                Log.e(TAG, "Erro crítico ao popular o banco de dados", e)
+                false
             }
+        }
+    }
+
+    private fun <T> carregarJsonList(contexto: Context, resourceId: Int, gson: Gson, typeOfT: Type): List<T?>? {
+        return try {
+            contexto.resources.openRawResource(resourceId).use { inputStream ->
+                val jsonString = inputStream.bufferedReader().use { it.readText() }
+                gson.fromJson<List<T?>>(jsonString, typeOfT)
+            }
+        } catch (e: Exception) {
+            Log.e(TAG, "Erro ao ler JSON com resource ID: $resourceId", e)
+            null
         }
     }
 }
