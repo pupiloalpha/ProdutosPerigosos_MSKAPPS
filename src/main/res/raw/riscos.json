@@ -1,0 +1,716 @@
+[
+  {
+    "id": 1,
+    "codigo": "20",
+    "titulo": "Gás asfixiante ou gás sem risco subsidiário",
+    "descricao": "Gás não inflamável e não tóxico que pode causar asfixia ao deslocar o oxigênio em ambientes fechados ou de pouca ventilação. Requer isolamento do local e ventilação adequada.",
+    "reacao_agua": false
+  },
+  {
+    "id": 2,
+    "codigo": "22",
+    "titulo": "Gás liquefeito refrigerado, asfixiante",
+    "descricao": "Gás mantido a baixíssima temperatura. Além do risco de asfixia por deslocamento de ar, apresenta perigo extremo de queimaduras por frio intenso (geladura) ao contato com a pele ou olhos.",
+    "reacao_agua": false
+  },
+  {
+    "id": 3,
+    "codigo": "223",
+    "titulo": "Gás liquefeito refrigerado, inflamável",
+    "descricao": "Gás mantido a baixas temperaturas que forma misturas explosivas/inflamáveis com o ar. Oferece duplo risco: explosão/incêndio e queimaduras severas por frio intenso.",
+    "reacao_agua": false
+  },
+  {
+    "id": 4,
+    "codigo": "225",
+    "titulo": "Gás liquefeito refrigerado, oxidante (intensifica o fogo)",
+    "descricao": "Gás mantido a baixas temperaturas que libera oxigênio ou estimula vigorosamente a combustão de outros materiais. Apresenta risco de queimadura por frio e agravamento de incêndios.",
+    "reacao_agua": false
+  },
+  {
+    "id": 5,
+    "codigo": "23",
+    "titulo": "Gás inflamável",
+    "descricao": "Gás que se inflama facilmente em contato com fontes de ignição (fagulhas, chamas, calor). Pode formar misturas explosivas com o ar atmosférico e propagar chamas rapidamente.",
+    "reacao_agua": false
+  },
+  {
+    "id": 6,
+    "codigo": "238",
+    "titulo": "Gás inflamável, corrosivo",
+    "descricao": "Gás que apresenta alto risco de incêndio/explosão e simultaneamente ataca e destrói tecidos vivos ou metais por ação química, complicando ações de estancamento de vazamento.",
+    "reacao_agua": false
+  },
+  {
+    "id": 7,
+    "codigo": "239",
+    "titulo": "Gás inflamável, pode conduzir espontaneamente à violenta reação",
+    "descricao": "Gás altamente inflamável suscetível a reações de polimerização ou decomposição violenta e espontânea quando exposto a calor, atrito ou contaminação.",
+    "reacao_agua": false
+  },
+  {
+    "id": 8,
+    "codigo": "25",
+    "titulo": "Gás oxidante (intensifica o fogo)",
+    "descricao": "Gás não inflamável por si só, mas que alimenta ativamente a combustão, podendo fazer com que materiais combustíveis entrem em ignição rapidamente ou queimem com grande intensidade.",
+    "reacao_agua": false
+  },
+  {
+    "id": 9,
+    "codigo": "26",
+    "titulo": "Gás tóxico",
+    "descricao": "Gás altamente perigoso à vida e à saúde se inalado, absorvido pela pele ou ingerido, mesmo em baixas concentrações. Exige o uso obrigatório de Equipamento de Proteção Respiratória Autônoma (EPRA).",
+    "reacao_agua": false
+  },
+  {
+    "id": 10,
+    "codigo": "263",
+    "titulo": "Gás tóxico, inflamável",
+    "descricao": "Gás tóxico que também possui limites de inflamabilidade no ar. Apresenta severo risco à vida por inalação concomitantemente com risco de explosão ou incêndio.",
+    "reacao_agua": false
+  },
+  {
+    "id": 11,
+    "codigo": "265",
+    "titulo": "Gás tóxico, oxidante (intensifica o fogo)",
+    "descricao": "Gás que combina alta toxicidade por inalação com capacidade de acelerar e intensificar a combustão de matérias orgânicas ou combustíveis no entorno.",
+    "reacao_agua": false
+  },
+  {
+    "id": 12,
+    "codigo": "268",
+    "titulo": "Gás tóxico, corrosivo",
+    "descricao": "Gás que ataca gravemente as vias respiratórias e mucosas e causa queimaduras químicas severas no contato com a pele, além de possuir alta toxicidade sistêmica.",
+    "reacao_agua": false
+  },
+  {
+    "id": 13,
+    "codigo": "28",
+    "titulo": "Gás corrosivo",
+    "descricao": "Gás que causa destruição visível ou alterações irreversíveis nos tecidos vivos e degradação em metais e equipamentos de proteção comum.",
+    "reacao_agua": false
+  },
+  {
+    "id": 14,
+    "codigo": "30",
+    "titulo": "Líquido inflamável (23 °C ≤ PFg ≤ 60,5 °C), ou líquido/sólido inflamável fundido com PFg > 60,5 °C, aquecido",
+    "descricao": "Líquido de médio risco de inflamabilidade ou produto transportado aquecido. Libera vapores inflamáveis quando exposto a temperaturas elevadas ou fontes de ignição.",
+    "reacao_agua": false
+  },
+  {
+    "id": 15,
+    "codigo": "323",
+    "titulo": "Líquido inflamável, que reage com água, desprendendo gases inflamáveis",
+    "descricao": "Líquido inflamável que, ao entrar em contato com umidade ou água, decompõe-se quimicamente liberando vapores ou gases que podem se inflamar.",
+    "reacao_agua": true
+  },
+  {
+    "id": 16,
+    "codigo": "X323",
+    "titulo": "Líquido inflamável, que reage perigosamente com água, desprendendo gases inflamáveis",
+    "descricao": "Líquido inflamável com reação violenta na presença de água. O uso de água em combate a incêndios ou contenção é estritamente proibido, pois gera gases inflamáveis em grande quantidade.",
+    "reacao_agua": true
+  },
+  {
+    "id": 17,
+    "codigo": "33",
+    "titulo": "Líquido altamente inflamável (PFg ≤ 23 °C)",
+    "descricao": "Líquido com baixo ponto de fulgor que libera grandes volumes de vapores inflamáveis à temperatura ambiente. Apresenta perigo extremo e imediato de incêndio e explosão.",
+    "reacao_agua": false
+  },
+  {
+    "id": 18,
+    "codigo": "333",
+    "titulo": "Líquido pirofórico",
+    "descricao": "Líquido extremamente instável que se inflama espontaneamente dentro de poucos minutos em contato com o ar atmosférico, sem necessidade de fonte externa de ignição.",
+    "reacao_agua": false
+  },
+  {
+    "id": 19,
+    "codigo": "X333",
+    "titulo": "Líquido pirofórico, que reage perigosamente com água",
+    "descricao": "Líquido que inflama sozinho no ar e reage violentamente com a água. Proibido qualquer emprego de água; exige agentes extintores secos especiais (como pó químico D ou areia seca).",
+    "reacao_agua": true
+  },
+  {
+    "id": 20,
+    "codigo": "336",
+    "titulo": "Líquido altamente inflamável, tóxico",
+    "descricao": "Líquido com facilidade extrema de inflamar que também volatiliza vapores tóxicos, os quais podem ser fatais por inalação ou absorção cutânea.",
+    "reacao_agua": false
+  },
+  {
+    "id": 21,
+    "codigo": "338",
+    "titulo": "Líquido altamente inflamável, corrosivo",
+    "descricao": "Líquido fortemente inflamável capaz de causar queimaduras químicas graves e rápida corrosão de recipientes e estruturas metálicas.",
+    "reacao_agua": false
+  },
+  {
+    "id": 22,
+    "codigo": "X338",
+    "titulo": "Líquido altamente inflamável, corrosivo, que reage perigosamente com água",
+    "descricao": "Líquido muito inflamável e corrosivo que reage de maneira violenta ou explosiva ao contato com a água. Vedado o uso de água no combate ou neutralização.",
+    "reacao_agua": true
+  },
+  {
+    "id": 23,
+    "codigo": "339",
+    "titulo": "Líquido altamente inflamável, pode conduzir espontaneamente à violenta reação",
+    "descricao": "Líquido fortemente inflamável que possui propensão à polimerização exotérmica ou decomposição violenta quando aquecido ou contaminado.",
+    "reacao_agua": false
+  },
+  {
+    "id": 24,
+    "codigo": "36",
+    "titulo": "Líquido inflamável (23 °C ≤ PFg ≤ 60,5 °C), levemente tóxico ou líquido sujeito ao autoaquecimento, tóxico",
+    "descricao": "Líquido inflamável que apresenta toxicidade moderada ou capacidade de autoaquecimento em armazenamento/transporte prolongado.",
+    "reacao_agua": false
+  },
+  {
+    "id": 25,
+    "codigo": "362",
+    "titulo": "Líquido inflamável, tóxico, que reage com água, desprendendo gases inflamáveis",
+    "descricao": "Líquido com riscos combinados de inflamabilidade e toxicidade que, ao interagir com água, emite vapores inflamáveis adicionais.",
+    "reacao_agua": true
+  },
+  {
+    "id": 26,
+    "codigo": "X362",
+    "titulo": "Líquido inflamável, tóxico, que reage perigosamente com água, desprendendo gases inflamáveis",
+    "descricao": "Líquido inflamável e tóxico cuja reação com água é violenta e exala gases inflamáveis perigosos. Requer combate a incêndio por meios secos.",
+    "reacao_agua": true
+  },
+  {
+    "id": 27,
+    "codigo": "368",
+    "titulo": "Líquido inflamável, tóxico, corrosivo",
+    "descricao": "Produto de risco triplo: inflama-se facilmente, é nocivo/fatal por toxicidade e destrói tecidos e materiais por ação corrosiva.",
+    "reacao_agua": false
+  },
+  {
+    "id": 28,
+    "codigo": "38",
+    "titulo": "Líquido inflamável (23 °C ≤ PFg ≤ 60,5 °C), levemente corrosivo, ou líquido sujeito ao autoaquecimento, corrosivo",
+    "descricao": "Líquido de moderada inflamabilidade com efeito corrosivo secundário aos tecidos e contêineres de transporte.",
+    "reacao_agua": false
+  },
+  {
+    "id": 29,
+    "codigo": "382",
+    "titulo": "Líquido inflamável, corrosivo, que reage com água, desprendendo gases inflamáveis",
+    "descricao": "Líquido inflamável e corrosivo que decompõe na presença de água com liberação de vapores inflamáveis.",
+    "reacao_agua": true
+  },
+  {
+    "id": 30,
+    "codigo": "X382",
+    "titulo": "Líquido inflamável, corrosivo, que reage perigosamente com água, desprendendo gases inflamáveis",
+    "descricao": "Líquido corrosivo e inflamável com reação violenta com a água. Proibida a utilização de água na emergência.",
+    "reacao_agua": true
+  },
+  {
+    "id": 31,
+    "codigo": "39",
+    "titulo": "Líquido inflamável que pode conduzir espontaneamente à violenta reação",
+    "descricao": "Líquido inflamável suscetível a instabilidade química e reações exotérmicas descontroladas na presença de catalisadores ou calor.",
+    "reacao_agua": false
+  },
+  {
+    "id": 32,
+    "codigo": "40",
+    "titulo": "Sólido inflamável, ou substância autorreagente, ou substância sujeita ao autoaquecimento",
+    "descricao": "Sólido que inflama facilmente por atrito, fagulhas ou calor; ou substância que se aquece espontaneamente ou sofre decomposição exotérmica sem necessidade de oxigênio.",
+    "reacao_agua": false
+  },
+  {
+    "id": 33,
+    "codigo": "423",
+    "titulo": "Sólido que reage com água, desprendendo gases inflamáveis",
+    "descricao": "Sólido que ao molhar libera gases inflamáveis que podem inflamar-se com o calor gerado pela própria reação.",
+    "reacao_agua": true
+  },
+  {
+    "id": 34,
+    "codigo": "X423",
+    "titulo": "Sólido que reage perigosamente com água, desprendendo gases inflamáveis",
+    "descricao": "Sólido que interage violentamente com água liberando gases inflamáveis explosivos. Não jogar água sob hipótese alguma.",
+    "reacao_agua": true
+  },
+  {
+    "id": 35,
+    "codigo": "43",
+    "titulo": "Sólido espontaneamente inflamável (pirofórico)",
+    "descricao": "Sólido que entra em ignição instantânea ao contato com o ar seco ou úmido sem necessidade de fagulha.",
+    "reacao_agua": false
+  },
+  {
+    "id": 36,
+    "codigo": "X432",
+    "titulo": "Sólido espontaneamente inflamável (pirofórico), que reage perigosamente com água, desprendendo gases inflamáveis",
+    "descricao": "Sólido pirofórico com reação violenta e perigosa na presença de umidade/água. Uso de água terminantemente proibido.",
+    "reacao_agua": true
+  },
+  {
+    "id": 37,
+    "codigo": "44",
+    "titulo": "Sólido inflamável, em estado fundido numa temperatura elevada",
+    "descricao": "Sólido mantido e transportado em forma líquida/fundida a altas temperaturas, apresentando risco grave de queimaduras térmicas e incêndio.",
+    "reacao_agua": false
+  },
+  {
+    "id": 38,
+    "codigo": "446",
+    "titulo": "Sólido inflamável, tóxico, em estado fundido numa temperatura elevada",
+    "descricao": "Sólido fundido aquecido que inflama e desprende vapores tóxicos fatais durante seu manuseio ou em acidentes.",
+    "reacao_agua": false
+  },
+  {
+    "id": 39,
+    "codigo": "46",
+    "titulo": "Sólido inflamável ou sujeito ao autoaquecimento, tóxico",
+    "descricao": "Sólido combustível que produz efeitos tóxicos severos ao ser ingerido, inalado ou manuseado sem proteção.",
+    "reacao_agua": false
+  },
+  {
+    "id": 40,
+    "codigo": "462",
+    "titulo": "Sólido tóxico que reage com água, desprendendo gases inflamáveis",
+    "descricao": "Sólido nocivo que, ao entrar em contato com água, gera gases altamente inflamáveis.",
+    "reacao_agua": true
+  },
+  {
+    "id": 41,
+    "codigo": "X462",
+    "titulo": "Sólido que reage perigosamente com água, desprendendo gases tóxicos",
+    "descricao": "Sólido cuja reação com água é violenta e exala nuvens de gases de alta toxicidade. Proibida aplicação de água.",
+    "reacao_agua": true
+  },
+  {
+    "id": 42,
+    "codigo": "48",
+    "titulo": "Sólido inflamável ou sujeito ao autoaquecimento, corrosivo",
+    "descricao": "Sólido combustível que causa destruição química da pele ou metais por corrosão.",
+    "reacao_agua": false
+  },
+  {
+    "id": 43,
+    "codigo": "482",
+    "titulo": "Sólido corrosivo que reage com água, desprendendo gases inflamáveis",
+    "descricao": "Sólido corrosivo que reage com a umidade liberando vapores combustíveis.",
+    "reacao_agua": true
+  },
+  {
+    "id": 44,
+    "codigo": "X482",
+    "titulo": "Sólido que reage perigosamente com água, desprendendo gases corrosivos",
+    "descricao": "Sólido que reage violentamente com água liberando gases corrosivos perigosos para a equipe de socorro. Proibido uso de água.",
+    "reacao_agua": true
+  },
+  {
+    "id": 45,
+    "codigo": "50",
+    "titulo": "Substância oxidante (intensifica o fogo)",
+    "descricao": "Agente comburente que libera oxigênio e acelera fortemente a queima de qualquer matéria combustível presente.",
+    "reacao_agua": false
+  },
+  {
+    "id": 46,
+    "codigo": "539",
+    "titulo": "Peróxido orgânico inflamável",
+    "descricao": "Substância termicamente instável que combina alto risco de decomposição exotérmica, inflamabilidade e sensibilidade ao choque ou atrito.",
+    "reacao_agua": false
+  },
+  {
+    "id": 47,
+    "codigo": "55",
+    "titulo": "Substância fortemente oxidante (intensifica o fogo)",
+    "descricao": "Comburente de alta potência com capacidade de causar ignição espontânea ao entrar em contato com materiais combustíveis como madeira ou óleo.",
+    "reacao_agua": false
+  },
+  {
+    "id": 48,
+    "codigo": "556",
+    "titulo": "Substância fortemente oxidante (intensifica o fogo), tóxica",
+    "descricao": "Oxidante vigoroso com alto grau de toxicidade sistêmica, agravando acidentes por combinar envenenamento e risco de incêndio.",
+    "reacao_agua": false
+  },
+  {
+    "id": 49,
+    "codigo": "558",
+    "titulo": "Substância fortemente oxidante (intensifica o fogo), corrosiva",
+    "descricao": "Oxidante potente que corrói rapidamente materiais e provoca severas lesões teciduais.",
+    "reacao_agua": false
+  },
+  {
+    "id": 50,
+    "codigo": "559",
+    "titulo": "Substância fortemente oxidante (intensifica o fogo), pode conduzir espontaneamente à violenta reação",
+    "descricao": "Oxidante forte e instável, suscetível a decomposições explosivas espontâneas sob aquecimento ou contaminação.",
+    "reacao_agua": false
+  },
+  {
+    "id": 51,
+    "codigo": "56",
+    "titulo": "Substância oxidante (intensifica o fogo), tóxica",
+    "descricao": "Substância comburente que também é tóxica à saúde humana no manuseio ou inalação de seus vapores.",
+    "reacao_agua": false
+  },
+  {
+    "id": 52,
+    "codigo": "568",
+    "titulo": "Substância oxidante (intensifica o fogo), tóxica, corrosiva",
+    "descricao": "Produto químico com triplo risco: comburente, tóxico e corrosivo.",
+    "reacao_agua": false
+  },
+  {
+    "id": 53,
+    "codigo": "58",
+    "titulo": "Substância oxidante (intensifica o fogo), corrosiva",
+    "descricao": "Substância comburente que ataca superfícies e causa lesões corrosivas graves.",
+    "reacao_agua": false
+  },
+  {
+    "id": 54,
+    "codigo": "59",
+    "titulo": "Substância oxidante (intensifica o fogo), pode conduzir espontaneamente à violenta reação",
+    "descricao": "Oxidante com risco de reação descontrolada e violenta sob condições de confinamento ou aumento de temperatura.",
+    "reacao_agua": false
+  },
+  {
+    "id": 55,
+    "codigo": "60",
+    "titulo": "Substância tóxica ou levemente tóxica",
+    "descricao": "Produto químico perigoso à saúde por ingestão, inalabilidade ou absorção dérmica. Exige cuidados no manuseio.",
+    "reacao_agua": false
+  },
+  {
+    "id": 56,
+    "codigo": "606",
+    "titulo": "Substância infectante",
+    "descricao": "Contém agentes patogênicos (bactérias, vírus, fungos, príons) capazes de transmitir doenças graves a seres humanos ou animais.",
+    "reacao_agua": false
+  },
+  {
+    "id": 57,
+    "codigo": "623",
+    "titulo": "Líquido tóxico que reage com água, desprendendo gases inflamáveis",
+    "descricao": "Líquido tóxico que decompõe com água gerando vapores inflamáveis.",
+    "reacao_agua": true
+  },
+  {
+    "id": 58,
+    "codigo": "63",
+    "titulo": "Substância tóxica, inflamável (23 °C ≤ PFg ≤ 60,5 °C)",
+    "descricao": "Produto tóxico que possui temperatura de fulgor que permite ignição sob aquecimento moderado.",
+    "reacao_agua": false
+  },
+  {
+    "id": 59,
+    "codigo": "638",
+    "titulo": "Substância tóxica, inflamável (23 °C ≤ PFg ≤ 60,5 °C), corrosiva",
+    "descricao": "Produto tóxico, moderadamente inflamável e com ação destrutiva por corrosão.",
+    "reacao_agua": false
+  },
+  {
+    "id": 60,
+    "codigo": "639",
+    "titulo": "Substância tóxica, inflamável (PFg ≤ 60,5 °C), pode conduzir espontaneamente a violenta reação",
+    "descricao": "Produto tóxico e inflamável que possui elevada instabilidade e risco de reação exotérmica violenta.",
+    "reacao_agua": false
+  },
+  {
+    "id": 61,
+    "codigo": "64",
+    "titulo": "Sólido tóxico, inflamável ou sujeito ao autoaquecimento",
+    "descricao": "Sólido com características de risco à saúde associado à facilidade de queima ou autoaquecimento.",
+    "reacao_agua": false
+  },
+  {
+    "id": 62,
+    "codigo": "642",
+    "titulo": "Sólido tóxico que reage com água, desprendendo gases inflamáveis",
+    "descricao": "Sólido nocivo que libera vapores combustíveis ao molhar-se.",
+    "reacao_agua": true
+  },
+  {
+    "id": 63,
+    "codigo": "65",
+    "titulo": "Substância tóxica, oxidante (intensifica o fogo)",
+    "descricao": "Produto altamente nocivo à vida que atua como agente comburente estimulando incêndios.",
+    "reacao_agua": false
+  },
+  {
+    "id": 64,
+    "codigo": "66",
+    "titulo": "Substância altamente tóxica",
+    "descricao": "Produto de altíssima periculosidade. Doses mínimas por inalação, contato cutâneo ou ingestão podem ser fatais em pouco tempo.",
+    "reacao_agua": false
+  },
+  {
+    "id": 65,
+    "codigo": "663",
+    "titulo": "Substância altamente tóxica, inflamável (PFg ≤ 60,5 °C)",
+    "descricao": "Produto altamente letal e simultaneamente inflamável. Exige máximo rigor em isolamento e EPIs especiais.",
+    "reacao_agua": false
+  },
+  {
+    "id": 66,
+    "codigo": "664",
+    "titulo": "Sólido altamente tóxico, inflamável ou sujeito ao autoaquecimento",
+    "descricao": "Sólido de extrema toxicidade que também apresenta risco de queima fácil ou autoaquecimento.",
+    "reacao_agua": false
+  },
+  {
+    "id": 67,
+    "codigo": "665",
+    "titulo": "Substância altamente tóxica, oxidante (intensifica o fogo)",
+    "descricao": "Produto letal e comburente de alta potência. Risco extremo combinando contaminação e fogo.",
+    "reacao_agua": false
+  },
+  {
+    "id": 68,
+    "codigo": "668",
+    "titulo": "Substância altamente tóxica, corrosiva",
+    "descricao": "Produto de toxicidade fatal e ação corrosiva violenta em tecidos vivos.",
+    "reacao_agua": false
+  },
+  {
+    "id": 69,
+    "codigo": "X668",
+    "titulo": "Substância altamente tóxica, corrosiva, que reage perigosamente com água",
+    "descricao": "Produto fatal, corrosivo e com reação perigosa com a água. Proibido o uso de água no atendimento da emergência.",
+    "reacao_agua": true
+  },
+  {
+    "id": 70,
+    "codigo": "669",
+    "titulo": "Substância altamente tóxica que pode conduzir espontaneamente à violenta reação",
+    "descricao": "Substância de toxicidade letal suscetível a decomposição ou polimerização rápida e explosiva.",
+    "reacao_agua": false
+  },
+  {
+    "id": 71,
+    "codigo": "68",
+    "titulo": "Substância tóxica, corrosiva",
+    "descricao": "Produto tóxico para a saúde humana que destrói tecidos e metais por corrosão.",
+    "reacao_agua": false
+  },
+  {
+    "id": 72,
+    "codigo": "69",
+    "titulo": "Substância tóxica ou levemente tóxica pode conduzir espontaneamente à violenta reação",
+    "descricao": "Produto tóxico instável que pode reagir violentamente sem aviso em condições inadequadas.",
+    "reacao_agua": false
+  },
+  {
+    "id": 73,
+    "codigo": "70",
+    "titulo": "Material radioativo",
+    "descricao": "Emite radiação ionizante espontaneamente. Exige rigoroso controle de tempo de exposição, distância e blindagem.",
+    "reacao_agua": false
+  },
+  {
+    "id": 74,
+    "codigo": "72",
+    "titulo": "Gás radioativo",
+    "descricao": "Gás que emite partículas/ondas de radiação ionizante. Apresenta risco elevado de contaminação interna por inalação.",
+    "reacao_agua": false
+  },
+  {
+    "id": 75,
+    "codigo": "723",
+    "titulo": "Gás radioativo, inflamável",
+    "descricao": "Gás radioativo que também é inflamável. Risco duplo de irradiação/contaminação e incêndio.",
+    "reacao_agua": false
+  },
+  {
+    "id": 76,
+    "codigo": "73",
+    "titulo": "Líquido radioativo, inflamável (PFg ≤ 60,5 °C)",
+    "descricao": "Líquido que emite radiação e libera vapores que podem incendiar-se facilmente.",
+    "reacao_agua": false
+  },
+  {
+    "id": 77,
+    "codigo": "74",
+    "titulo": "Sólido radioativo, inflamável",
+    "descricao": "Sólido que emite radiação ionizante e que entra em combustão facilmente.",
+    "reacao_agua": false
+  },
+  {
+    "id": 78,
+    "codigo": "75",
+    "titulo": "Material radioativo, oxidante (intensifica o fogo)",
+    "descricao": "Material radioativo que atua como comburente, aumentando a intensidade de incêndios no local.",
+    "reacao_agua": false
+  },
+  {
+    "id": 79,
+    "codigo": "76",
+    "titulo": "Material radioativo, tóxico",
+    "descricao": "Material com perigo duplo de irradiação física e envenenamento tóxico ao corpo.",
+    "reacao_agua": false
+  },
+  {
+    "id": 80,
+    "codigo": "78",
+    "titulo": "Material radioativo, corrosivo",
+    "descricao": "Material radioativo que causa queimaduras químicas por corrosão ao contato com tecidos.",
+    "reacao_agua": false
+  },
+  {
+    "id": 81,
+    "codigo": "80",
+    "titulo": "Substância corrosiva ou levemente corrosiva",
+    "descricao": "Produto químico que por ação direta causa danos irreversíveis à pele, olhos e estruturas metálicas.",
+    "reacao_agua": false
+  },
+  {
+    "id": 82,
+    "codigo": "X80",
+    "titulo": "Substância corrosiva ou levemente corrosiva, que reage perigosamente com água",
+    "descricao": "Corrosivo que reage com a água de forma violenta ou exotérmica. Evitar uso de água na emergência.",
+    "reacao_agua": true
+  },
+  {
+    "id": 83,
+    "codigo": "823",
+    "titulo": "Líquido corrosivo que reage com água, desprendendo gases inflamáveis",
+    "descricao": "Líquido corrosivo que produz gases inflamáveis quando entra em contato com água.",
+    "reacao_agua": true
+  },
+  {
+    "id": 84,
+    "codigo": "83",
+    "titulo": "Substância corrosiva ou levemente corrosiva, inflamável (23 °C ≤ PFg ≤ 60,5 °C)",
+    "descricao": "Produto corrosivo com inflamabilidade moderada quando exposto ao calor.",
+    "reacao_agua": false
+  },
+  {
+    "id": 85,
+    "codigo": "X83",
+    "titulo": "Substância corrosiva ou levemente corrosiva, inflamável (23 °C ≤ PFg ≤ 60,5 °C) que reage perigosamente com água",
+    "descricao": "Produto corrosivo e inflamável com reação violenta ao contato com a água. Uso de água não permitido.",
+    "reacao_agua": true
+  },
+  {
+    "id": 86,
+    "codigo": "839",
+    "titulo": "Substância corrosiva ou levemente corrosiva, inflamável (23 °C ≤ PFg ≤ 60,5 °C), que pode conduzir espontaneamente à violenta reação",
+    "descricao": "Produto corrosivo e inflamável com instabilidade química propensa a reações súbitas.",
+    "reacao_agua": false
+  },
+  {
+    "id": 87,
+    "codigo": "X839",
+    "titulo": "Substância corrosiva ou levemente corrosiva, inflamável (23 °C ≤ PFg ≤ 60,5 °C), que pode conduzir espontaneamente à violenta reação e que reage perigosamente com água",
+    "descricao": "Produto instável, inflamável e corrosivo que reage perigosamente com a água. Vedada a aplicação de água.",
+    "reacao_agua": true
+  },
+  {
+    "id": 88,
+    "codigo": "84",
+    "titulo": "Sólido corrosivo, inflamável ou sujeito ao autoaquecimento",
+    "descricao": "Sólido corrosivo com facilidade para ignição ou autoaquecimento em estoque/transporte.",
+    "reacao_agua": false
+  },
+  {
+    "id": 89,
+    "codigo": "842",
+    "titulo": "Sólido corrosivo, que reage com água, desprendendo gases inflamáveis",
+    "descricao": "Sólido corrosivo que interage com a umidade/água gerando gases com risco de incêndio.",
+    "reacao_agua": true
+  },
+  {
+    "id": 90,
+    "codigo": "85",
+    "titulo": "Substância corrosiva ou levemente corrosiva, oxidante (intensifica o fogo)",
+    "descricao": "Corrosivo que atua como agente comburente, agilizando a queima de materiais no entorno.",
+    "reacao_agua": false
+  },
+  {
+    "id": 91,
+    "codigo": "856",
+    "titulo": "Substância corrosiva ou levemente corrosiva, oxidante (intensifica o fogo), tóxica",
+    "descricao": "Produto com risco triplo: ação corrosiva, poder comburente e efeito tóxico para a saúde.",
+    "reacao_agua": false
+  },
+  {
+    "id": 92,
+    "codigo": "86",
+    "titulo": "Substância corrosiva ou levemente corrosiva, tóxica",
+    "descricao": "Corrosivo com ação tóxica agregada, danificando tecidos pelo contato e pelo envenenamento.",
+    "reacao_agua": false
+  },
+  {
+    "id": 93,
+    "codigo": "88",
+    "titulo": "Substância altamente corrosiva",
+    "descricao": "Corrosivo extremado. Causa necrose tecidual e destruição metálica em curto tempo de contato.",
+    "reacao_agua": false
+  },
+  {
+    "id": 94,
+    "codigo": "X88",
+    "titulo": "Substância altamente corrosiva, que reage perigosamente com água",
+    "descricao": "Produto fortemente corrosivo que reage com grande violência ao entrar em contato com água. Proibido jogar água.",
+    "reacao_agua": true
+  },
+  {
+    "id": 95,
+    "codigo": "883",
+    "titulo": "Substância altamente corrosiva, inflamável (23 °C ≤ PFg ≤ 60,5 °C)",
+    "descricao": "Produto com corrosividade severa aliado a risco moderado de inflamação.",
+    "reacao_agua": false
+  },
+  {
+    "id": 96,
+    "codigo": "884",
+    "titulo": "Sólido altamente corrosivo, inflamável ou sujeito ao autoaquecimento",
+    "descricao": "Sólido fortemente corrosivo capaz de incendiar-se ou autoaquecer-se.",
+    "reacao_agua": false
+  },
+  {
+    "id": 97,
+    "codigo": "885",
+    "titulo": "Substância altamente corrosiva, oxidante (intensifica o fogo)",
+    "descricao": "Corrosivo severo com ação fortemente comburente, estimulando chamas.",
+    "reacao_agua": false
+  },
+  {
+    "id": 98,
+    "codigo": "886",
+    "titulo": "Substância altamente corrosiva, tóxica",
+    "descricao": "Produto intensamente corrosivo com alta toxicidade sistêmica ao organismo.",
+    "reacao_agua": false
+  },
+  {
+    "id": 99,
+    "codigo": "X886",
+    "titulo": "Substância altamente corrosiva, tóxica, que reage perigosamente com água",
+    "descricao": "Produto muito corrosivo e tóxico com reação violenta com a água. Vedada intervenção com água.",
+    "reacao_agua": true
+  },
+  {
+    "id": 100,
+    "codigo": "89",
+    "titulo": "Substância corrosiva ou levemente corrosiva que pode conduzir espontaneamente à violenta reação",
+    "descricao": "Corrosivo instável propenso a reações descontroladas ou decomposição rápida.",
+    "reacao_agua": false
+  },
+  {
+    "id": 101,
+    "codigo": "90",
+    "titulo": "Substâncias que apresentam risco para o meio ambiente; substâncias perigosas diversas",
+    "descricao": "Produtos que não se enquadram nas classes 1 a 8, mas oferecem poluição e danos ao meio ambiente (aquático/terrestre) ou riscos específicos no transporte.",
+    "reacao_agua": false
+  },
+  {
+    "id": 102,
+    "codigo": "99",
+    "titulo": "Substâncias perigosas diversas transportadas em temperatura elevada",
+    "descricao": "Substâncias diversas mantidas ou transportadas em altas temperaturas (líquidos ≥ 100 °C ou sólidos ≥ 240 °C), trazendo perigo direto de queimaduras térmicas graves.",
+    "reacao_agua": false
+  }
+]

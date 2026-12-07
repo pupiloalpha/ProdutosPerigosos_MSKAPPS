@@ -1,0 +1,2810 @@
+[
+  {
+    "onu": "1251",
+    "derramePequenoIsolar": "150",
+    "derramePequenoProtegerDia": "1,6",
+    "derramePequenoProtegerNoite": "3,6",
+    "derrameGrandeIsolar": "1000",
+    "derrameGrandeProtegerDia": "11,0+",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "1259",
+    "derramePequenoIsolar": "150",
+    "derramePequenoProtegerDia": "1,4",
+    "derramePequenoProtegerNoite": "4,9",
+    "derrameGrandeIsolar": "1000",
+    "derrameGrandeProtegerDia": "11,0+",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "1295",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,7",
+    "derrameGrandeProtegerNoite": "2,3"
+  },
+  {
+    "onu": "1298",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,2"
+  },
+  {
+    "onu": "1305",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "2"
+  },
+  {
+    "onu": "1305",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "2"
+  },
+  {
+    "onu": "1340",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,5"
+  },
+  {
+    "onu": "1360",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1,5",
+    "derrameGrandeIsolar": "500",
+    "derrameGrandeProtegerDia": "4,4",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "1380",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,7",
+    "derramePequenoProtegerNoite": "2,3",
+    "derrameGrandeIsolar": "400",
+    "derrameGrandeProtegerDia": "4,6",
+    "derrameGrandeProtegerNoite": "8,9"
+  },
+  {
+    "onu": "1384",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1,2"
+  },
+  {
+    "onu": "1384",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1,2"
+  },
+  {
+    "onu": "1397",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,5",
+    "derramePequenoProtegerNoite": "1,9",
+    "derrameGrandeIsolar": "600",
+    "derrameGrandeProtegerDia": "5,7",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "1412",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1"
+  },
+  {
+    "onu": "1419",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1,7",
+    "derrameGrandeIsolar": "600",
+    "derrameGrandeProtegerDia": "5,3",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "1432",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,3",
+    "derramePequenoProtegerNoite": "1,2",
+    "derrameGrandeIsolar": "400",
+    "derrameGrandeProtegerDia": "3,5",
+    "derrameGrandeProtegerNoite": "10,6"
+  },
+  {
+    "onu": "1510",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "1"
+  },
+  {
+    "onu": "1541",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1"
+  },
+  {
+    "onu": "1556",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,5",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,7",
+    "derrameGrandeProtegerNoite": "2,2"
+  },
+  {
+    "onu": "1556",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "0,8"
+  },
+  {
+    "onu": "1556",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,2",
+    "derrameGrandeProtegerNoite": "0,2"
+  },
+  {
+    "onu": "1560",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "1,1",
+    "derrameGrandeProtegerNoite": "1,8"
+  },
+  {
+    "onu": "1560",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "1,1",
+    "derrameGrandeProtegerNoite": "1,8"
+  },
+  {
+    "onu": "1569",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,8",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "1,1",
+    "derrameGrandeProtegerNoite": "2,3"
+  },
+  {
+    "onu": "1580",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "1,9",
+    "derrameGrandeProtegerNoite": "3,3"
+  },
+  {
+    "onu": "1581",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,1",
+    "derrameGrandeProtegerNoite": "5,9"
+  },
+  {
+    "onu": "1581",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,1",
+    "derrameGrandeProtegerNoite": "5,9"
+  },
+  {
+    "onu": "1582",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,7"
+  },
+  {
+    "onu": "1582",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,7"
+  },
+  {
+    "onu": "1583",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "1,9",
+    "derrameGrandeProtegerNoite": "3,3"
+  },
+  {
+    "onu": "1589",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1,5",
+    "derrameGrandeIsolar": "600",
+    "derrameGrandeProtegerDia": "4,1",
+    "derrameGrandeProtegerNoite": "8"
+  },
+  {
+    "onu": "1589",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1,5",
+    "derrameGrandeIsolar": "400",
+    "derrameGrandeProtegerDia": "3,1",
+    "derrameGrandeProtegerNoite": "6,8"
+  },
+  {
+    "onu": "1595",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "0,7"
+  },
+  {
+    "onu": "1605",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "0,5"
+  },
+  {
+    "onu": "1612",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,8",
+    "derramePequenoProtegerNoite": "2,7",
+    "derrameGrandeIsolar": "400",
+    "derrameGrandeProtegerDia": "3,5",
+    "derrameGrandeProtegerNoite": "8,1"
+  },
+  {
+    "onu": "1613",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,1"
+  },
+  {
+    "onu": "1613",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,1"
+  },
+  {
+    "onu": "1614",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "1,7"
+  },
+  {
+    "onu": "1647",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,7",
+    "derrameGrandeProtegerNoite": "2,2"
+  },
+  {
+    "onu": "1647",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,7",
+    "derrameGrandeProtegerNoite": "2,2"
+  },
+  {
+    "onu": "1660",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "2,2"
+  },
+  {
+    "onu": "1660",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "2,2"
+  },
+  {
+    "onu": "1670",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,8",
+    "derrameGrandeProtegerNoite": "1,4"
+  },
+  {
+    "onu": "1680",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1,2"
+  },
+  {
+    "onu": "1680",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1,2"
+  },
+  {
+    "onu": "1689",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,4"
+  },
+  {
+    "onu": "1689",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,4"
+  },
+  {
+    "onu": "1694",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "2,7"
+  },
+  {
+    "onu": "1695",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "1,1"
+  },
+  {
+    "onu": "1697",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1,4"
+  },
+  {
+    "onu": "1698",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1,4"
+  },
+  {
+    "onu": "1698",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1,4"
+  },
+  {
+    "onu": "1699",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "200",
+    "derrameGrandeProtegerDia": "1",
+    "derrameGrandeProtegerNoite": "3,8"
+  },
+  {
+    "onu": "1716",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "1,7"
+  },
+  {
+    "onu": "1717",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,9",
+    "derrameGrandeProtegerNoite": "2,8"
+  },
+  {
+    "onu": "1722",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "1,2",
+    "derramePequenoProtegerNoite": "2,8",
+    "derrameGrandeIsolar": "600",
+    "derrameGrandeProtegerDia": "7,8",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "1722",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "1,2",
+    "derramePequenoProtegerNoite": "2,8",
+    "derrameGrandeIsolar": "600",
+    "derrameGrandeProtegerDia": "7,8",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "1724",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "1,9"
+  },
+  {
+    "onu": "1725",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,2"
+  },
+  {
+    "onu": "1726",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "2,1"
+  },
+  {
+    "onu": "1728",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "1,9"
+  },
+  {
+    "onu": "1732",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,5",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "1,2",
+    "derrameGrandeProtegerNoite": "4"
+  },
+  {
+    "onu": "1741",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,5",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "1,3",
+    "derrameGrandeProtegerNoite": "3,9"
+  },
+  {
+    "onu": "1741",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "1,5"
+  },
+  {
+    "onu": "1744",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,6",
+    "derramePequenoProtegerNoite": "1,8",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "3,1",
+    "derrameGrandeProtegerNoite": "6,6"
+  },
+  {
+    "onu": "1744",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,6",
+    "derramePequenoProtegerNoite": "1,8",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "3,1",
+    "derrameGrandeProtegerNoite": "6,6"
+  },
+  {
+    "onu": "1745",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,5",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "1,3",
+    "derrameGrandeProtegerNoite": "4,2"
+  },
+  {
+    "onu": "1745",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,9",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "1,5",
+    "derrameGrandeProtegerNoite": "3,2"
+  },
+  {
+    "onu": "1746",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,5",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "1,1",
+    "derrameGrandeProtegerNoite": "3,9"
+  },
+  {
+    "onu": "1746",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "0,5"
+  },
+  {
+    "onu": "1747",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,2"
+  },
+  {
+    "onu": "1749",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1,8",
+    "derrameGrandeIsolar": "400",
+    "derrameGrandeProtegerDia": "2,7",
+    "derrameGrandeProtegerNoite": "7,2"
+  },
+  {
+    "onu": "1752",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "0,9"
+  },
+  {
+    "onu": "1752",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,3",
+    "derramePequenoProtegerNoite": "0,7",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "1,4",
+    "derrameGrandeProtegerNoite": "2,3"
+  },
+  {
+    "onu": "1753",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1"
+  },
+  {
+    "onu": "1754",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,5",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "1",
+    "derrameGrandeProtegerNoite": "2,9"
+  },
+  {
+    "onu": "1754",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "0,4"
+  },
+  {
+    "onu": "1754",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,5",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "1",
+    "derrameGrandeProtegerNoite": "2,9"
+  },
+  {
+    "onu": "1754",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,9",
+    "derrameGrandeProtegerNoite": "5,7"
+  },
+  {
+    "onu": "1754",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,5",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "1",
+    "derrameGrandeProtegerNoite": "2,9"
+  },
+  {
+    "onu": "1754",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,9",
+    "derrameGrandeProtegerNoite": "5,7"
+  },
+  {
+    "onu": "1758",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,2",
+    "derrameGrandeProtegerNoite": "0,8"
+  },
+  {
+    "onu": "1762",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,4"
+  },
+  {
+    "onu": "1763",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,4"
+  },
+  {
+    "onu": "1765",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1"
+  },
+  {
+    "onu": "1766",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,7",
+    "derrameGrandeProtegerNoite": "2,2"
+  },
+  {
+    "onu": "1767",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,1"
+  },
+  {
+    "onu": "1769",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,2",
+    "derrameGrandeProtegerNoite": "0,6"
+  },
+  {
+    "onu": "1771",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,4"
+  },
+  {
+    "onu": "1777",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,2",
+    "derrameGrandeProtegerNoite": "0,8"
+  },
+  {
+    "onu": "1781",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,2",
+    "derrameGrandeProtegerNoite": "0,7"
+  },
+  {
+    "onu": "1784",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,5"
+  },
+  {
+    "onu": "1799",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,6"
+  },
+  {
+    "onu": "1800",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,4"
+  },
+  {
+    "onu": "1801",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,6"
+  },
+  {
+    "onu": "1804",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,6"
+  },
+  {
+    "onu": "1806",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,6"
+  },
+  {
+    "onu": "1808",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "2"
+  },
+  {
+    "onu": "1809",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,8",
+    "derrameGrandeProtegerNoite": "2,8"
+  },
+  {
+    "onu": "1809",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,7",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "1,5",
+    "derrameGrandeProtegerNoite": "3"
+  },
+  {
+    "onu": "1810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,7",
+    "derrameGrandeProtegerNoite": "2,3"
+  },
+  {
+    "onu": "1810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,3",
+    "derramePequenoProtegerNoite": "0,5",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "1,1",
+    "derrameGrandeProtegerNoite": "2"
+  },
+  {
+    "onu": "1815",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "0,8"
+  },
+  {
+    "onu": "1816",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "2"
+  },
+  {
+    "onu": "1818",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,9",
+    "derrameGrandeProtegerNoite": "2,9"
+  },
+  {
+    "onu": "1828",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,2"
+  },
+  {
+    "onu": "1828",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,7",
+    "derrameGrandeProtegerNoite": "1,2"
+  },
+  {
+    "onu": "1829",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,9",
+    "derrameGrandeProtegerNoite": "5,7"
+  },
+  {
+    "onu": "1829",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,9",
+    "derrameGrandeProtegerNoite": "5,7"
+  },
+  {
+    "onu": "1829",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,9",
+    "derrameGrandeProtegerNoite": "5,7"
+  },
+  {
+    "onu": "1831",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,9",
+    "derrameGrandeProtegerNoite": "5,7"
+  },
+  {
+    "onu": "1831",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,9",
+    "derrameGrandeProtegerNoite": "5,7"
+  },
+  {
+    "onu": "1834",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,8"
+  },
+  {
+    "onu": "1834",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,5",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "1",
+    "derrameGrandeProtegerNoite": "2,1"
+  },
+  {
+    "onu": "1836",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,3",
+    "derramePequenoProtegerNoite": "1,4",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "3,3",
+    "derrameGrandeProtegerNoite": "7,5"
+  },
+  {
+    "onu": "1836",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,3",
+    "derramePequenoProtegerNoite": "0,7",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,9",
+    "derrameGrandeProtegerNoite": "1,9"
+  },
+  {
+    "onu": "1838",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "1,9"
+  },
+  {
+    "onu": "1838",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "0,8"
+  },
+  {
+    "onu": "1859",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,5",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,9"
+  },
+  {
+    "onu": "1859",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,5",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,9"
+  },
+  {
+    "onu": "1892",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,8",
+    "derrameGrandeProtegerNoite": "1,9"
+  },
+  {
+    "onu": "1892",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "0,9"
+  },
+  {
+    "onu": "1898",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,4"
+  },
+  {
+    "onu": "1911",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,3",
+    "derramePequenoProtegerNoite": "1,2",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "1,7",
+    "derrameGrandeProtegerNoite": "4,3"
+  },
+  {
+    "onu": "1911",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,3",
+    "derramePequenoProtegerNoite": "1,2",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "1,7",
+    "derrameGrandeProtegerNoite": "4,3"
+  },
+  {
+    "onu": "1923",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1,2"
+  },
+  {
+    "onu": "1923",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1,2"
+  },
+  {
+    "onu": "1929",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1,1"
+  },
+  {
+    "onu": "1929",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1,1"
+  },
+  {
+    "onu": "1931",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1,1"
+  },
+  {
+    "onu": "1931",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1,1"
+  },
+  {
+    "onu": "1953",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,6",
+    "derramePequenoProtegerNoite": "2,5",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,4",
+    "derrameGrandeProtegerNoite": "8,9"
+  },
+  {
+    "onu": "1953",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,6",
+    "derramePequenoProtegerNoite": "2,5",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,4",
+    "derrameGrandeProtegerNoite": "8,9"
+  },
+  {
+    "onu": "1955",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,5",
+    "derramePequenoProtegerNoite": "2,1",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,4",
+    "derrameGrandeProtegerNoite": "8,9"
+  },
+  {
+    "onu": "1967",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "1",
+    "derramePequenoProtegerNoite": "3,4",
+    "derrameGrandeIsolar": "500",
+    "derrameGrandeProtegerDia": "4,4",
+    "derrameGrandeProtegerNoite": "9,6"
+  },
+  {
+    "onu": "1975",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "2,2"
+  },
+  {
+    "onu": "1975",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "2,2"
+  },
+  {
+    "onu": "1975",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "2,2"
+  },
+  {
+    "onu": "1975",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "2,2"
+  },
+  {
+    "onu": "1975",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "2,2"
+  },
+  {
+    "onu": "1975",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "2,2"
+  },
+  {
+    "onu": "1994",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,9",
+    "derramePequenoProtegerNoite": "2,1",
+    "derrameGrandeIsolar": "500",
+    "derrameGrandeProtegerDia": "5,5",
+    "derrameGrandeProtegerNoite": "8,9"
+  },
+  {
+    "onu": "2004",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "2,3"
+  },
+  {
+    "onu": "2011",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1,6",
+    "derrameGrandeIsolar": "500",
+    "derrameGrandeProtegerDia": "4,8",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "2012",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,3",
+    "derramePequenoProtegerNoite": "1,2",
+    "derrameGrandeIsolar": "400",
+    "derrameGrandeProtegerDia": "3,1",
+    "derrameGrandeProtegerNoite": "9,4"
+  },
+  {
+    "onu": "2013",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,3",
+    "derramePequenoProtegerNoite": "1,1",
+    "derrameGrandeIsolar": "400",
+    "derrameGrandeProtegerDia": "3",
+    "derrameGrandeProtegerNoite": "9,4"
+  },
+  {
+    "onu": "2032",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "1,1"
+  },
+  {
+    "onu": "2032",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "1,1"
+  },
+  {
+    "onu": "2186",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "500",
+    "derrameGrandeProtegerDia": "2,8",
+    "derrameGrandeProtegerNoite": "10,2"
+  },
+  {
+    "onu": "2188",
+    "derramePequenoIsolar": "200",
+    "derramePequenoProtegerDia": "1,1",
+    "derramePequenoProtegerNoite": "4",
+    "derrameGrandeIsolar": "1000",
+    "derrameGrandeProtegerDia": "7",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "2188",
+    "derramePequenoIsolar": "400",
+    "derramePequenoProtegerDia": "2",
+    "derramePequenoProtegerNoite": "5,5",
+    "derrameGrandeIsolar": "1000",
+    "derrameGrandeProtegerDia": "9,2",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "2189",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "1",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,2",
+    "derrameGrandeProtegerNoite": "10,3"
+  },
+  {
+    "onu": "2190",
+    "derramePequenoIsolar": "800",
+    "derramePequenoProtegerDia": "5,3",
+    "derramePequenoProtegerNoite": "11,0+",
+    "derrameGrandeIsolar": "1000",
+    "derrameGrandeProtegerDia": "11,0+",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "2190",
+    "derramePequenoIsolar": "800",
+    "derramePequenoProtegerDia": "5,3",
+    "derramePequenoProtegerNoite": "11,0+",
+    "derrameGrandeIsolar": "1000",
+    "derrameGrandeProtegerDia": "11,0+",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "2191",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,5",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "1,7",
+    "derrameGrandeProtegerNoite": "4,9"
+  },
+  {
+    "onu": "2192",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,8",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,9",
+    "derrameGrandeProtegerNoite": "2,8"
+  },
+  {
+    "onu": "2194",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1,9",
+    "derrameGrandeIsolar": "500",
+    "derrameGrandeProtegerDia": "2,9",
+    "derrameGrandeProtegerNoite": "6,4"
+  },
+  {
+    "onu": "2195",
+    "derramePequenoIsolar": "200",
+    "derramePequenoProtegerDia": "1,2",
+    "derramePequenoProtegerNoite": "4,3",
+    "derrameGrandeIsolar": "1000",
+    "derrameGrandeProtegerDia": "9,4",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "2196",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,8",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "1",
+    "derrameGrandeProtegerNoite": "2,9"
+  },
+  {
+    "onu": "2197",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "1",
+    "derrameGrandeProtegerNoite": "3,2"
+  },
+  {
+    "onu": "2198",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "1,1",
+    "derrameGrandeIsolar": "200",
+    "derrameGrandeProtegerDia": "1,3",
+    "derrameGrandeProtegerNoite": "3,8"
+  },
+  {
+    "onu": "2198",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "1,1",
+    "derrameGrandeIsolar": "200",
+    "derrameGrandeProtegerDia": "1,3",
+    "derrameGrandeProtegerNoite": "3,8"
+  },
+  {
+    "onu": "2199",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,6",
+    "derramePequenoProtegerNoite": "2,5",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,4",
+    "derrameGrandeProtegerNoite": "8,9"
+  },
+  {
+    "onu": "2202",
+    "derramePequenoIsolar": "200",
+    "derramePequenoProtegerDia": "1,3",
+    "derramePequenoProtegerNoite": "4,6",
+    "derrameGrandeIsolar": "1000",
+    "derrameGrandeProtegerDia": "8,7",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "2204",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,7",
+    "derrameGrandeIsolar": "500",
+    "derrameGrandeProtegerDia": "3,3",
+    "derrameGrandeProtegerNoite": "8,7"
+  },
+  {
+    "onu": "2232",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,9",
+    "derrameGrandeProtegerNoite": "1,5"
+  },
+  {
+    "onu": "2232",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,9",
+    "derrameGrandeProtegerNoite": "1,5"
+  },
+  {
+    "onu": "2308",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "0,8",
+    "derrameGrandeProtegerNoite": "2,5"
+  },
+  {
+    "onu": "2308",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "0,8",
+    "derrameGrandeProtegerNoite": "2,5"
+  },
+  {
+    "onu": "2308",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "0,8",
+    "derrameGrandeProtegerNoite": "2,5"
+  },
+  {
+    "onu": "2308",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "0,8",
+    "derrameGrandeProtegerNoite": "2,5"
+  },
+  {
+    "onu": "2334",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "1,7",
+    "derrameGrandeProtegerNoite": "3"
+  },
+  {
+    "onu": "2337",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "0,5"
+  },
+  {
+    "onu": "2353",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1"
+  },
+  {
+    "onu": "2382",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "1",
+    "derrameGrandeProtegerNoite": "1,7"
+  },
+  {
+    "onu": "2382",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "1",
+    "derrameGrandeProtegerNoite": "1,7"
+  },
+  {
+    "onu": "2395",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,2",
+    "derrameGrandeProtegerNoite": "0,6"
+  },
+  {
+    "onu": "2407",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,7",
+    "derrameGrandeProtegerNoite": "1,4"
+  },
+  {
+    "onu": "2417",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,8",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,9",
+    "derrameGrandeProtegerNoite": "3"
+  },
+  {
+    "onu": "2417",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,8",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,9",
+    "derrameGrandeProtegerNoite": "3"
+  },
+  {
+    "onu": "2418",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,6",
+    "derramePequenoProtegerNoite": "2,6",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,7",
+    "derrameGrandeProtegerNoite": "10,3"
+  },
+  {
+    "onu": "2420",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,3",
+    "derramePequenoProtegerNoite": "1,5",
+    "derrameGrandeIsolar": "1000",
+    "derrameGrandeProtegerDia": "8,4",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "2421",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "1,2"
+  },
+  {
+    "onu": "2434",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,2",
+    "derrameGrandeProtegerNoite": "0,6"
+  },
+  {
+    "onu": "2435",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,1"
+  },
+  {
+    "onu": "2437",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,2",
+    "derrameGrandeProtegerNoite": "0,6"
+  },
+  {
+    "onu": "2438",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "1,1"
+  },
+  {
+    "onu": "2442",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,7",
+    "derrameGrandeProtegerNoite": "1,3"
+  },
+  {
+    "onu": "2474",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,7",
+    "derramePequenoProtegerNoite": "2",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "3,1",
+    "derrameGrandeProtegerNoite": "5,3"
+  },
+  {
+    "onu": "2477",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "0,8"
+  },
+  {
+    "onu": "2480",
+    "derramePequenoIsolar": "150",
+    "derramePequenoProtegerDia": "1,8",
+    "derramePequenoProtegerNoite": "5,3",
+    "derrameGrandeIsolar": "1000",
+    "derrameGrandeProtegerDia": "11,0+",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "2481",
+    "derramePequenoIsolar": "150",
+    "derramePequenoProtegerDia": "1,5",
+    "derramePequenoProtegerNoite": "3,8",
+    "derrameGrandeIsolar": "1000",
+    "derrameGrandeProtegerDia": "11,0+",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "2482",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "1,2",
+    "derramePequenoProtegerNoite": "2,8",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "9,6",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "2483",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "1,3",
+    "derramePequenoProtegerNoite": "3",
+    "derrameGrandeIsolar": "1000",
+    "derrameGrandeProtegerDia": "11,0+",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "2484",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "1,1",
+    "derramePequenoProtegerNoite": "2,6",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "9,3",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "2485",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,8",
+    "derramePequenoProtegerNoite": "1,7",
+    "derrameGrandeIsolar": "400",
+    "derrameGrandeProtegerDia": "4,8",
+    "derrameGrandeProtegerNoite": "6,9"
+  },
+  {
+    "onu": "2486",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,8",
+    "derramePequenoProtegerNoite": "1,8",
+    "derrameGrandeIsolar": "400",
+    "derrameGrandeProtegerDia": "4,8",
+    "derrameGrandeProtegerNoite": "7,4"
+  },
+  {
+    "onu": "2487",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "1,6",
+    "derrameGrandeProtegerNoite": "2,5"
+  },
+  {
+    "onu": "2488",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,3",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "1",
+    "derrameGrandeProtegerNoite": "1,4"
+  },
+  {
+    "onu": "2495",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,5",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "1,2",
+    "derrameGrandeProtegerNoite": "4,2"
+  },
+  {
+    "onu": "2521",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "0,5"
+  },
+  {
+    "onu": "2534",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,7",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "1,6",
+    "derrameGrandeProtegerNoite": "4,3"
+  },
+  {
+    "onu": "2548",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,3",
+    "derramePequenoProtegerNoite": "1,4",
+    "derrameGrandeIsolar": "400",
+    "derrameGrandeProtegerDia": "2,3",
+    "derrameGrandeProtegerNoite": "6,5"
+  },
+  {
+    "onu": "2600",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,7",
+    "derrameGrandeProtegerNoite": "2,7"
+  },
+  {
+    "onu": "2600",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,7",
+    "derrameGrandeProtegerNoite": "2,7"
+  },
+  {
+    "onu": "2600",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,7",
+    "derrameGrandeProtegerNoite": "2,7"
+  },
+  {
+    "onu": "2600",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,7",
+    "derrameGrandeProtegerNoite": "2,7"
+  },
+  {
+    "onu": "2605",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "1,6",
+    "derrameGrandeProtegerNoite": "2,5"
+  },
+  {
+    "onu": "2606",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "0,5"
+  },
+  {
+    "onu": "2644",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "0,8"
+  },
+  {
+    "onu": "2646",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "0,5"
+  },
+  {
+    "onu": "2668",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "0,5"
+  },
+  {
+    "onu": "2676",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1,7",
+    "derrameGrandeIsolar": "500",
+    "derrameGrandeProtegerDia": "2,8",
+    "derrameGrandeProtegerNoite": "7,2"
+  },
+  {
+    "onu": "2691",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,5"
+  },
+  {
+    "onu": "2692",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "1",
+    "derrameGrandeProtegerNoite": "3"
+  },
+  {
+    "onu": "2692",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1"
+  },
+  {
+    "onu": "2740",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,7",
+    "derrameGrandeProtegerNoite": "1,3"
+  },
+  {
+    "onu": "2742",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "0,6"
+  },
+  {
+    "onu": "2742",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "0,5"
+  },
+  {
+    "onu": "2743",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "0,5"
+  },
+  {
+    "onu": "2806",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "2,2"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,1",
+    "derrameGrandeProtegerNoite": "0,5"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,7",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "2,1"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,6",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "2"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "0,7"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1,2",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "2,3",
+    "derrameGrandeProtegerNoite": "4,5"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "0,8",
+    "derrameGrandeIsolar": "400",
+    "derrameGrandeProtegerDia": "1,7",
+    "derrameGrandeProtegerNoite": "2,4"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,9",
+    "derrameGrandeProtegerNoite": "1,1"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "0,4"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "0,4"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "0,5"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,3",
+    "derrameGrandeProtegerNoite": "0,5"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,1",
+    "derrameGrandeProtegerNoite": "0,1"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,8",
+    "derramePequenoProtegerNoite": "1,8",
+    "derrameGrandeIsolar": "400",
+    "derrameGrandeProtegerDia": "4,8",
+    "derrameGrandeProtegerNoite": "7,4"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "0,4"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1,2",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "2,3",
+    "derrameGrandeProtegerNoite": "4,5"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "0,8",
+    "derrameGrandeIsolar": "400",
+    "derrameGrandeProtegerDia": "1,7",
+    "derrameGrandeProtegerNoite": "2,4"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "0,7"
+  },
+  {
+    "onu": "2810",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "0,4"
+  },
+  {
+    "onu": "2811",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,7",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "2,3"
+  },
+  {
+    "onu": "2826",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "0,7"
+  },
+  {
+    "onu": "2845",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,3",
+    "derramePequenoProtegerNoite": "0,8",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "1,6",
+    "derrameGrandeProtegerNoite": "2,9"
+  },
+  {
+    "onu": "2845",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1,2",
+    "derrameGrandeIsolar": "200",
+    "derrameGrandeProtegerDia": "2,6",
+    "derrameGrandeProtegerNoite": "4,5"
+  },
+  {
+    "onu": "2901",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "1",
+    "derrameGrandeIsolar": "400",
+    "derrameGrandeProtegerDia": "2,4",
+    "derrameGrandeProtegerNoite": "6,5"
+  },
+  {
+    "onu": "2927",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,2",
+    "derrameGrandeProtegerNoite": "0,3"
+  },
+  {
+    "onu": "2927",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "1,2",
+    "derramePequenoProtegerNoite": "2,8",
+    "derrameGrandeIsolar": "600",
+    "derrameGrandeProtegerDia": "7,8",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "2929",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "1,1",
+    "derramePequenoProtegerNoite": "2,6",
+    "derrameGrandeIsolar": "600",
+    "derrameGrandeProtegerDia": "7,8",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "2977",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "2,3"
+  },
+  {
+    "onu": "2977",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "2,3"
+  },
+  {
+    "onu": "2978",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "2,2"
+  },
+  {
+    "onu": "2978",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,4",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "2,2"
+  },
+  {
+    "onu": "2985",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,6"
+  },
+  {
+    "onu": "2986",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,6"
+  },
+  {
+    "onu": "2987",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,6"
+  },
+  {
+    "onu": "2988",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,6"
+  },
+  {
+    "onu": "3023",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "0,7"
+  },
+  {
+    "onu": "3023",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "0,7"
+  },
+  {
+    "onu": "3048",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,5",
+    "derramePequenoProtegerNoite": "1,9",
+    "derrameGrandeIsolar": "600",
+    "derrameGrandeProtegerDia": "5,8",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "3049",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,3"
+  },
+  {
+    "onu": "3049",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,3"
+  },
+  {
+    "onu": "3052",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,3"
+  },
+  {
+    "onu": "3052",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,3"
+  },
+  {
+    "onu": "3052",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,3"
+  },
+  {
+    "onu": "3057",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "1",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,6",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "3079",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "0,9"
+  },
+  {
+    "onu": "3083",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,7",
+    "derrameGrandeIsolar": "500",
+    "derrameGrandeProtegerDia": "3,1",
+    "derrameGrandeProtegerNoite": "8,4"
+  },
+  {
+    "onu": "3122",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,8",
+    "derramePequenoProtegerNoite": "1,8",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,9",
+    "derrameGrandeProtegerNoite": "5,7"
+  },
+  {
+    "onu": "3123",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,8",
+    "derramePequenoProtegerNoite": "1,8",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,9",
+    "derrameGrandeProtegerNoite": "5,7"
+  },
+  {
+    "onu": "3160",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,6",
+    "derramePequenoProtegerNoite": "2,5",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,4",
+    "derrameGrandeProtegerNoite": "8,9"
+  },
+  {
+    "onu": "3162",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,5",
+    "derramePequenoProtegerNoite": "2,1",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,4",
+    "derrameGrandeProtegerNoite": "8,9"
+  },
+  {
+    "onu": "3246",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,1",
+    "derrameGrandeIsolar": "30",
+    "derrameGrandeProtegerDia": "0,2",
+    "derrameGrandeProtegerNoite": "0,2"
+  },
+  {
+    "onu": "3275",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "0,9"
+  },
+  {
+    "onu": "3276",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "0,9"
+  },
+  {
+    "onu": "3278",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1,2",
+    "derrameGrandeIsolar": "200",
+    "derrameGrandeProtegerDia": "2,6",
+    "derrameGrandeProtegerNoite": "4,5"
+  },
+  {
+    "onu": "3279",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,4",
+    "derramePequenoProtegerNoite": "1,2",
+    "derrameGrandeIsolar": "200",
+    "derrameGrandeProtegerDia": "2,6",
+    "derrameGrandeProtegerNoite": "4,5"
+  },
+  {
+    "onu": "3280",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,2",
+    "derramePequenoProtegerNoite": "0,8",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "2",
+    "derrameGrandeProtegerNoite": "4,8"
+  },
+  {
+    "onu": "3281",
+    "derramePequenoIsolar": "150",
+    "derramePequenoProtegerDia": "1,4",
+    "derramePequenoProtegerNoite": "4,9",
+    "derrameGrandeIsolar": "1000",
+    "derrameGrandeProtegerDia": "11,0+",
+    "derrameGrandeProtegerNoite": "11,0+"
+  },
+  {
+    "onu": "3287",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,8",
+    "derramePequenoProtegerNoite": "1,8",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,9",
+    "derrameGrandeProtegerNoite": "5,7"
+  },
+  {
+    "onu": "3289",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,8",
+    "derramePequenoProtegerNoite": "1,8",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,9",
+    "derrameGrandeProtegerNoite": "5,7"
+  },
+  {
+    "onu": "3294",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "200",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,9"
+  },
+  {
+    "onu": "3300",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,8",
+    "derrameGrandeProtegerNoite": "2,5"
+  },
+  {
+    "onu": "3300",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,8",
+    "derrameGrandeProtegerNoite": "2,5"
+  },
+  {
+    "onu": "3303",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,5",
+    "derramePequenoProtegerNoite": "2,1",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,4",
+    "derrameGrandeProtegerNoite": "8,9"
+  },
+  {
+    "onu": "3304",
+    "derramePequenoIsolar": "150",
+    "derramePequenoProtegerDia": "0,7",
+    "derramePequenoProtegerNoite": "2,5",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,7",
+    "derrameGrandeProtegerNoite": "10,3"
+  },
+  {
+    "onu": "3305",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,7",
+    "derramePequenoProtegerNoite": "2,5",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,7",
+    "derrameGrandeProtegerNoite": "10,3"
+  },
+  {
+    "onu": "3306",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,6",
+    "derramePequenoProtegerNoite": "2,5",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,4",
+    "derrameGrandeProtegerNoite": "8,9"
+  },
+  {
+    "onu": "3307",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,5",
+    "derramePequenoProtegerNoite": "2,1",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,4",
+    "derrameGrandeProtegerNoite": "8,9"
+  },
+  {
+    "onu": "3308",
+    "derramePequenoIsolar": "150",
+    "derramePequenoProtegerDia": "0,7",
+    "derramePequenoProtegerNoite": "2,5",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,7",
+    "derrameGrandeProtegerNoite": "10,3"
+  },
+  {
+    "onu": "3309",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,7",
+    "derramePequenoProtegerNoite": "2,5",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,7",
+    "derrameGrandeProtegerNoite": "10,3"
+  },
+  {
+    "onu": "3310",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,6",
+    "derramePequenoProtegerNoite": "2,5",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,4",
+    "derrameGrandeProtegerNoite": "8,9"
+  },
+  {
+    "onu": "3318",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "150",
+    "derrameGrandeProtegerDia": "0,8",
+    "derrameGrandeProtegerNoite": "2,3"
+  },
+  {
+    "onu": "3355",
+    "derramePequenoIsolar": "100",
+    "derramePequenoProtegerDia": "0,6",
+    "derramePequenoProtegerNoite": "2,5",
+    "derrameGrandeIsolar": "800",
+    "derrameGrandeProtegerDia": "4,4",
+    "derrameGrandeProtegerNoite": "8,9"
+  },
+  {
+    "onu": "3361",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,6"
+  },
+  {
+    "onu": "3362",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "100",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "1,6"
+  },
+  {
+    "onu": "3381",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,8",
+    "derramePequenoProtegerNoite": "1,8",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,9",
+    "derrameGrandeProtegerNoite": "5,7"
+  },
+  {
+    "onu": "3382",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "0,8"
+  },
+  {
+    "onu": "3383",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,7",
+    "derramePequenoProtegerNoite": "2,3",
+    "derrameGrandeIsolar": "400",
+    "derrameGrandeProtegerDia": "4,6",
+    "derrameGrandeProtegerNoite": "8,9"
+  },
+  {
+    "onu": "3384",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "0,8"
+  },
+  {
+    "onu": "3385",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,8",
+    "derramePequenoProtegerNoite": "1,8",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,9",
+    "derrameGrandeProtegerNoite": "5,7"
+  },
+  {
+    "onu": "3386",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "0,8"
+  },
+  {
+    "onu": "3387",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,8",
+    "derramePequenoProtegerNoite": "1,8",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,9",
+    "derrameGrandeProtegerNoite": "5,7"
+  },
+  {
+    "onu": "3388",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,3",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,6",
+    "derrameGrandeProtegerNoite": "1"
+  },
+  {
+    "onu": "3389",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,8",
+    "derramePequenoProtegerNoite": "1,8",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "2,9",
+    "derrameGrandeProtegerNoite": "5,7"
+  },
+  {
+    "onu": "3390",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "0,8"
+  },
+  {
+    "onu": "3456",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,5",
+    "derrameGrandeIsolar": "200",
+    "derrameGrandeProtegerDia": "0,7",
+    "derrameGrandeProtegerNoite": "2,5"
+  },
+  {
+    "onu": "3461",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,4",
+    "derrameGrandeProtegerNoite": "1,3"
+  },
+  {
+    "onu": "3488",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,8",
+    "derramePequenoProtegerNoite": "1,7",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "4",
+    "derrameGrandeProtegerNoite": "6,5"
+  },
+  {
+    "onu": "3489",
+    "derramePequenoIsolar": "30",
+    "derramePequenoProtegerDia": "0,1",
+    "derramePequenoProtegerNoite": "0,2",
+    "derrameGrandeIsolar": "60",
+    "derrameGrandeProtegerDia": "0,5",
+    "derrameGrandeProtegerNoite": "0,7"
+  },
+  {
+    "onu": "3490",
+    "derramePequenoIsolar": "60",
+    "derramePequenoProtegerDia": "0,8",
+    "derramePequenoProtegerNoite": "1,7",
+    "derrameGrandeIsolar": "300",
+    "derrameGrandeProtegerDia": "4",
+    "derrameGrandeProtegerNoite": "6,5"
+  }
+]

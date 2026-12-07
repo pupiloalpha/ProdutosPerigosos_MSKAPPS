@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "codigo": "1",
+    "titulo_curto": "Classe 1 - Explosivos",
+    "titulo_exibicao": "Classe 1\nExplosivos",
+    "descricao": "Substância sólida ou líquida (ou mistura de substâncias) capaz de produzir gás por reação química, a temperatura, pressão e velocidade tais que provoque danos à sua volta. Incluem-se nesta definição as substâncias pirotécnicas, mesmo que não desprendam gases, concebidas para produzir efeito de calor, luz, som, gás ou fumaça por meio de reações químicas exotérmicas autossustentáveis não detonantes."
+  },
+  {
+    "id": 2,
+    "codigo": "2",
+    "titulo_curto": "Classe 2 - Gases",
+    "titulo_exibicao": "Classe 2\nGases",
+    "descricao": "Gases comprimidos, gases liquefeitos, gases liquefeitos refrigerados, gases dissolvidos, misturas de gases com um ou mais vapores de substâncias de outras classes, artigos carregados de gás, hexafluoreto de telúrio e geradores de aerossóis."
+  },
+  {
+    "id": 3,
+    "codigo": "3",
+    "titulo_curto": "Classe 3 - Líquidos inflamáveis",
+    "titulo_exibicao": "Classe 3\nLíquidos inflamáveis",
+    "descricao": "Líquidos, misturas de líquidos ou líquidos contendo sólidos em solução ou suspensão (ex.: tintas, vernizes e lacas, excluídas as substâncias classificadas de forma diversa por suas características) que produzam vapor inflamável a temperaturas de até 60,5 °C em ensaio de vaso fechado, ou até 65,6 °C em ensaio de vaso aberto (ponto de fulgor)."
+  },
+  {
+    "id": 4,
+    "codigo": "4",
+    "titulo_curto": "Classe 4 - Sólidos inflamáveis",
+    "titulo_exibicao": "Classe 4\nSólidos",
+    "descricao": "Sólidos que, em condições de transporte, sejam facilmente combustíveis ou possam causar ou contribuir para o fogo por atrito; substâncias autorreagentes que possam sofrer reação fortemente exotérmica; e explosivos sólidos insensibilizados que possam explodir se não estiverem suficientemente diluídos."
+  },
+  {
+    "id": 5,
+    "codigo": "5",
+    "titulo_curto": "Classe 5 - Oxidantes ou peróxidos",
+    "titulo_exibicao": "Classe 5\nOxidantes ou peróxidos",
+    "descricao": "Substâncias oxidantes que, embora não sendo necessariamente combustíveis, podem causar ou contribuir para a combustão de outros materiais por liberação de oxigênio; e peróxidos orgânicos (substâncias com a estrutura bivalente -O-O-), que são termicamente instáveis e sujeitos a decomposição exotérmica autoacelerável."
+  },
+  {
+    "id": 6,
+    "codigo": "6",
+    "titulo_curto": "Classe 6 - Tóxicos ou infectantes",
+    "titulo_exibicao": "Classe 6\nTóxicos ou infectantes",
+    "descricao": "Substâncias tóxicas capazes de provocar morte, lesões graves ou danos à saúde humana se ingeridas, inaladas ou se entrarem em contato com a pele. Substâncias infectantes contendo microrganismos (incluindo bactérias, vírus, riquétsias, parasitas e fungos) ou príons capazes de provocar doenças em seres humanos ou animais."
+  },
+  {
+    "id": 7,
+    "codigo": "7",
+    "titulo_curto": "Classe 7 - Materiais radioativos",
+    "titulo_exibicao": "Classe 7\nMateriais radioativos",
+    "descricao": "Materiais que contenham radionuclídeos cuja concentração de atividade e atividade total na expedição excedam os valores especificados pelas normas técnicas, capazes de emitir radiação ionizante de forma espontânea."
+  },
+  {
+    "id": 8,
+    "codigo": "8",
+    "titulo_curto": "Classe 8 - Substâncias corrosivas",
+    "titulo_exibicao": "Classe 8\nSubstâncias corrosivas",
+    "descricao": "Substâncias que, por ação química, causam severas lesões quando em contato com tecidos vivos ou que, em caso de vazamento, danificam ou destroem outras cargas ou o próprio meio de transporte."
+  },
+  {
+    "id": 9,
+    "codigo": "9",
+    "titulo_curto": "Classe 9 - Perigosos diversos",
+    "titulo_exibicao": "Classe 9\nPerigosos diversos",
+    "descricao": "Substâncias e artigos que apresentam, durante o transporte ou manuseio, um risco não abrangido por nenhuma das outras classes de risco (inclui substâncias que ameaçam o meio ambiente ou transportadas a temperaturas elevadas)."
+  }
+]

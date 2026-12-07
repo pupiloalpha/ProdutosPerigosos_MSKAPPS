@@ -1,0 +1,138 @@
+[
+  {
+    "id": 101,
+    "classe_id": 1,
+    "codigo": "1.1",
+    "titulo": "Subclasse 1.1",
+    "nome": "Substâncias e artigos com risco de explosão em massa",
+    "descricao": "Compreende substâncias e artigos que apresentam risco de explosão em massa, ou seja, aquela que afeta virtualmente toda a carga de modo praticamente instantâneo."
+  },
+  {
+    "id": 102,
+    "classe_id": 1,
+    "codigo": "1.2",
+    "titulo": "Subclasse 1.2",
+    "nome": "Substâncias e artigos com risco de projeção, mas sem risco de explosão em massa",
+    "descricao": "Compreende substâncias e artigos que apresentam risco de projeção ou de fragmentação, mas que não apresentam risco de explosão em massa."
+  },
+  {
+    "id": 103,
+    "classe_id": 1,
+    "codigo": "1.3",
+    "titulo": "Subclasse 1.3",
+    "nome": "Substâncias e artigos com risco de fogo e com pequeno risco de explosão ou de projeção, ou ambos, mas sem risco de explosão em massa",
+    "descricao": "Compreende substâncias e artigos que apresentam risco de fogo com pequeno risco de sopro (explosão) ou de projeção (ou ambos), mas sem risco de explosão em massa. Inclui aqueles que produzem calor radiante considerável ou que queimam uns após os outros, produzindo pequenos efeitos de sopro ou projeção."
+  },
+  {
+    "id": 104,
+    "classe_id": 1,
+    "codigo": "1.4",
+    "titulo": "Subclasse 1.4",
+    "nome": "Substâncias e artigos que não apresentam risco significativo",
+    "descricao": "Compreende substâncias e artigos que não apresentam risco significativo. Os efeitos decorrentes de um acendimento ou iniciação acidental durante o transporte ficam predominantemente confinados à embalagem, sem projeção de fragmentos de dimensões ou alcance consideráveis."
+  },
+  {
+    "id": 105,
+    "classe_id": 1,
+    "codigo": "1.5",
+    "titulo": "Subclasse 1.5",
+    "nome": "Substâncias muito insensíveis, com risco de explosão em massa",
+    "descricao": "Compreende substâncias muito insensíveis que apresentam risco de explosão em massa, porém com probabilidade muito pequena de iniciação ou de transição da queima para a detonação em condições normais de transporte."
+  },
+  {
+    "id": 106,
+    "classe_id": 1,
+    "codigo": "1.6",
+    "titulo": "Subclasse 1.6",
+    "nome": "Artigos extremamente insensíveis, sem risco de explosão em massa",
+    "descricao": "Compreende artigos extremamente insensíveis que contêm apenas substâncias insensíveis e que demonstram uma probabilidade desprezível de iniciação ou propagação acidental."
+  },
+  {
+    "id": 201,
+    "classe_id": 2,
+    "codigo": "2.1",
+    "titulo": "Subclasse 2.1",
+    "nome": "Gases inflamáveis",
+    "descricao": "Gases que a 20 °C e à pressão padrão de 101,3 kPa são inflamáveis em mistura de 13% ou menos (por volume) com o ar, ou que apresentam faixa de inflamabilidade com o ar de pelo menos 12 pontos percentuais, independentemente do limite inferior."
+  },
+  {
+    "id": 202,
+    "classe_id": 2,
+    "codigo": "2.2",
+    "titulo": "Subclasse 2.2",
+    "nome": "Gases não inflamáveis, não tóxicos",
+    "descricao": "Gases transportados a uma pressão de vapor não inferior a 280 kPa a 20 °C, ou como líquidos refrigerados, que sejam asfixiantes (que diluem ou substituem o oxigênio atmosférico) ou comburentes (que podem causar ou contribuir para a combustão)."
+  },
+  {
+    "id": 203,
+    "classe_id": 2,
+    "codigo": "2.3",
+    "titulo": "Subclasse 2.3",
+    "nome": "Gases tóxicos",
+    "descricao": "Gases conhecidos por serem altamente tóxicos ou corrosivos para as pessoas, ou que apresentam valor de CL50 (concentração letal 50%) para toxicidade aguda por inalação igual ou inferior a 5.000 ml/m³ (ppm)."
+  },
+  {
+    "id": 401,
+    "classe_id": 4,
+    "codigo": "4.1",
+    "titulo": "Subclasse 4.1",
+    "nome": "Sólidos inflamáveis, substâncias autorreagentes e explosivos sólidos insensibilizados",
+    "descricao": "Sólidos facilmente combustíveis que podem causar fogo por atrito; substâncias autorreagentes termicamente instáveis que podem sofrer decomposição fortemente exotérmica sem participação do oxigênio; e explosivos sólidos umedecidos/insensibilizados."
+  },
+  {
+    "id": 402,
+    "classe_id": 4,
+    "codigo": "4.2",
+    "titulo": "Subclasse 4.2",
+    "nome": "Substâncias sujeitas à combustão espontânea",
+    "descricao": "Substâncias pirofóricas (misturas líquidas ou sólidas que, mesmo em pequenas quantidades, inflamam-se dentro de 5 minutos após entrarem em contato com o ar) e substâncias sujeitas ao autoaquecimento em contato com o ar sem aporte de energia."
+  },
+  {
+    "id": 403,
+    "classe_id": 4,
+    "codigo": "4.3",
+    "titulo": "Subclasse 4.3",
+    "nome": "Substâncias que, em contato com água, emitem gases inflamáveis",
+    "descricao": "Substâncias que, por reação com a água, são suscetíveis de se tornarem espontaneamente inflamáveis ou de emitirem gases inflamáveis em quantidades perigosas (capazes de formar misturas explosivas com o ar)."
+  },
+  {
+    "id": 501,
+    "classe_id": 5,
+    "codigo": "5.1",
+    "titulo": "Subclasse 5.1",
+    "nome": "Substâncias oxidantes",
+    "descricao": "Substâncias que, embora não sendo necessariamente combustíveis, podem, em geral por liberação de oxigênio, causar ou contribuir para a combustão de outros materiais."
+  },
+  {
+    "id": 502,
+    "classe_id": 5,
+    "codigo": "5.2",
+    "titulo": "Subclasse 5.2",
+    "nome": "Peróxidos orgânicos",
+    "descricao": "Substâncias orgânicas contendo a estrutura bivalente -O-O-, consideradas derivadas do peróxido de hidrogênio. São substâncias termicamente instáveis que podem sofrer decomposição autoacelerável, ser suscetíveis à decomposição explosiva, queimar rapidamente ou ser sensíveis ao choque/atrito."
+  },
+  {
+    "id": 601,
+    "classe_id": 6,
+    "codigo": "6.1",
+    "titulo": "Subclasse 6.1",
+    "nome": "Substâncias tóxicas",
+    "descricao": "Substâncias capazes de provocar a morte, ferimentos graves ou danos à saúde humana se ingeridas, inaladas ou mantidas em contato com a pele."
+  },
+  {
+    "id": 602,
+    "classe_id": 6,
+    "codigo": "6.1*",
+    "titulo": "Subclasse 6.1*",
+    "nome": "Substâncias consideradas nocivas",
+    "descricao": "Substâncias que apresentam menor risco de toxicidade aguda, mas que possuem potencial nocivo à saúde, exigindo cuidados especiais de manuseio e embalagem durante o transporte para evitar contaminação."
+  },
+  {
+    "id": 603,
+    "classe_id": 6,
+    "codigo": "6.2",
+    "titulo": "Subclasse 6.2",
+    "nome": "Substâncias infectantes",
+    "descricao": "Substâncias que contêm ou sobre as quais haja suspeita razoável de conterem patógenos (microrganismos como bactérias, vírus, riquétsias, parasitas e fungos) ou príons capazes de provocar doenças em seres humanos ou animais."
+  }
+]

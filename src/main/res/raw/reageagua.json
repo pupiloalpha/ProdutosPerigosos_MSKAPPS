@@ -1,0 +1,337 @@
+[
+  {
+    "onu": "1162",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1183",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1196",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1242",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1250",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1295",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1298",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1305",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1340",
+    "gasToxicoCodigo": "H2S",
+    "gasToxicoDescricao": "Sulfeto de Hidrogênio"
+  },
+  {
+    "onu": "1360",
+    "gasToxicoCodigo": "PH3",
+    "gasToxicoDescricao": "Fosfino"
+  },
+  {
+    "onu": "1384",
+    "gasToxicoCodigo": "H2S,SO2",
+    "gasToxicoDescricao": "Sulfeto de Hidrogênio, Dióxido de Enxofre"
+  },
+  {
+    "onu": "1397",
+    "gasToxicoCodigo": "PH3",
+    "gasToxicoDescricao": "Fosfino"
+  },
+  {
+    "onu": "1412",
+    "gasToxicoCodigo": "NH3",
+    "gasToxicoDescricao": "Amoníaco"
+  },
+  {
+    "onu": "1419",
+    "gasToxicoCodigo": "PH3",
+    "gasToxicoDescricao": "Fosfino"
+  },
+  {
+    "onu": "1432",
+    "gasToxicoCodigo": "PH3",
+    "gasToxicoDescricao": "Fosfino"
+  },
+  {
+    "onu": "1541",
+    "gasToxicoCodigo": "HCN",
+    "gasToxicoDescricao": "Cianeto de Hidrogênio"
+  },
+  {
+    "onu": "1680",
+    "gasToxicoCodigo": "HCN",
+    "gasToxicoDescricao": "Cianeto de Hidrogênio"
+  },
+  {
+    "onu": "1689",
+    "gasToxicoCodigo": "HCN",
+    "gasToxicoDescricao": "Cianeto de Hidrogênio"
+  },
+  {
+    "onu": "1716",
+    "gasToxicoCodigo": "HBr",
+    "gasToxicoDescricao": "Brometo de Hidrogênio"
+  },
+  {
+    "onu": "1717",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1724",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1725",
+    "gasToxicoCodigo": "HBr",
+    "gasToxicoDescricao": "Brometo de Hidrogênio"
+  },
+  {
+    "onu": "1726",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1728",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1745",
+    "gasToxicoCodigo": "HF,Br2",
+    "gasToxicoDescricao": "Fluoreto de Hidrogênio, Bromo"
+  },
+  {
+    "onu": "1746",
+    "gasToxicoCodigo": "HF,Br2",
+    "gasToxicoDescricao": "Fluoreto de Hidrogênio, Bromo"
+  },
+  {
+    "onu": "1747",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1752",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1753",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1754",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1758",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1762",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1763",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1765",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1766",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1767",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1769",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1771",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1777",
+    "gasToxicoCodigo": "HF",
+    "gasToxicoDescricao": "Fluoreto de Hidrogênio"
+  },
+  {
+    "onu": "1781",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1784",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1799",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1800",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1801",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1804",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1806",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1808",
+    "gasToxicoCodigo": "HBr",
+    "gasToxicoDescricao": "Brometo de Hidrogênio"
+  },
+  {
+    "onu": "1809",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1810",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1815",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1816",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1818",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1828",
+    "gasToxicoCodigo": "HCl,SO2, H2S",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio, Dióxido de Enxofre, Sulfeto de Hidrogênio"
+  },
+  {
+    "onu": "1834",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1836",
+    "gasToxicoCodigo": "HCl,SO2",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio, Dióxido de Enxofre"
+  },
+  {
+    "onu": "1838",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "1898",
+    "gasToxicoCodigo": "HI",
+    "gasToxicoDescricao": "Iodeto de Hidrogênio"
+  },
+  {
+    "onu": "1923",
+    "gasToxicoCodigo": "H2S,SO2",
+    "gasToxicoDescricao": "Sulfeto de Hidrogênio, Dióxido de Enxofre"
+  },
+  {
+    "onu": "1929",
+    "gasToxicoCodigo": "H2S,SO2",
+    "gasToxicoDescricao": "Sulfeto de Hidrogênio, Dióxido de Enxofre"
+  },
+  {
+    "onu": "1931",
+    "gasToxicoCodigo": "H2S,SO2",
+    "gasToxicoDescricao": "Sulfeto de Hidrogênio, Dióxido de Enxofre"
+  },
+  {
+    "onu": "2004",
+    "gasToxicoCodigo": "NH3",
+    "gasToxicoDescricao": "Amônia"
+  },
+  {
+    "onu": "2011",
+    "gasToxicoCodigo": "PH3",
+    "gasToxicoDescricao": "Fosfino"
+  },
+  {
+    "onu": "2012",
+    "gasToxicoCodigo": "PH3",
+    "gasToxicoDescricao": "Fosfino"
+  },
+  {
+    "onu": "2013",
+    "gasToxicoCodigo": "PH3",
+    "gasToxicoDescricao": "Fosfino"
+  },
+  {
+    "onu": "2308",
+    "gasToxicoCodigo": "NO2",
+    "gasToxicoDescricao": "Dióxido de Oxigênio"
+  },
+  {
+    "onu": "2353",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  },
+  {
+    "onu": "2395",
+    "gasToxicoCodigo": "HCl",
+    "gasToxicoDescricao": "Cloreto de Hidrogênio"
+  }
+]
